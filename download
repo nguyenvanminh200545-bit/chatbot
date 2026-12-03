@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.sqlite
+.ipynb_checkpoints/
+webapp/medchat.sqlite
+.DS_Store

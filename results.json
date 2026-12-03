@@ -1,0 +1,922 @@
+{
+ "minutes": 61.2,
+ "n_calls": 1260,
+ "n_errors": 0,
+ "errors": [],
+ "summary": [
+  {
+   "Cấu hình": "B0",
+   "Số lượt": 50,
+   "Top-1 (%)": 36.0,
+   "Top-1 KTC95%": "24–50",
+   "Top-3 (%)": 58.0,
+   "Top-5 (%)": 66.0,
+   "MRR": 0.47,
+   "Số câu hỏi TB": 0.0,
+   "Thu thập thông tin (%)": 0.0,
+   "Thời gian TB (s)": 10.22
+  },
+  {
+   "Cấu hình": "B1",
+   "Số lượt": 50,
+   "Top-1 (%)": 36.0,
+   "Top-1 KTC95%": "24–50",
+   "Top-3 (%)": 52.0,
+   "Top-5 (%)": 60.0,
+   "MRR": 0.45,
+   "Số câu hỏi TB": 3.68,
+   "Thu thập thông tin (%)": 25.91,
+   "Thời gian TB (s)": 40.64
+  },
+  {
+   "Cấu hình": "B2",
+   "Số lượt": 50,
+   "Top-1 (%)": 48.0,
+   "Top-1 KTC95%": "35–61",
+   "Top-3 (%)": 56.0,
+   "Top-5 (%)": 64.0,
+   "MRR": 0.53,
+   "Số câu hỏi TB": 5.74,
+   "Thu thập thông tin (%)": 33.59,
+   "Thời gian TB (s)": 232.24
+  },
+  {
+   "Cấu hình": "Upper",
+   "Số lượt": 50,
+   "Top-1 (%)": 46.0,
+   "Top-1 KTC95%": "33–60",
+   "Top-3 (%)": 72.0,
+   "Top-5 (%)": 76.0,
+   "MRR": 0.59,
+   "Số câu hỏi TB": 0.0,
+   "Thu thập thông tin (%)": 100.0,
+   "Thời gian TB (s)": 8.69
+  }
+ ],
+ "by_group": [
+  {
+   "group": "Hô hấp",
+   "config": "B0",
+   "top1": 38.5,
+   "top3": 65.4
+  },
+  {
+   "group": "Hô hấp",
+   "config": "B1",
+   "top1": 38.5,
+   "top3": 57.7
+  },
+  {
+   "group": "Hô hấp",
+   "config": "B2",
+   "top1": 53.8,
+   "top3": 65.4
+  },
+  {
+   "group": "Hô hấp",
+   "config": "Upper",
+   "top1": 38.5,
+   "top3": 73.1
+  },
+  {
+   "group": "Tiêu hóa",
+   "config": "B0",
+   "top1": 33.3,
+   "top3": 50.0
+  },
+  {
+   "group": "Tiêu hóa",
+   "config": "B1",
+   "top1": 33.3,
+   "top3": 45.8
+  },
+  {
+   "group": "Tiêu hóa",
+   "config": "B2",
+   "top1": 41.7,
+   "top3": 45.8
+  },
+  {
+   "group": "Tiêu hóa",
+   "config": "Upper",
+   "top1": 54.2,
+   "top3": 70.8
+  }
+ ],
+ "mcnemar": [
+  {
+   "cặp (A vs B)": "B0 vs B1",
+   "n_cặp": 50,
+   "A sai→B đúng": 3,
+   "A đúng→B sai": 3,
+   "p_value (McNemar)": 1.0
+  },
+  {
+   "cặp (A vs B)": "B0 vs B2",
+   "n_cặp": 50,
+   "A sai→B đúng": 11,
+   "A đúng→B sai": 5,
+   "p_value (McNemar)": 0.2101
+  },
+  {
+   "cặp (A vs B)": "B1 vs B2",
+   "n_cặp": 50,
+   "A sai→B đúng": 8,
+   "A đúng→B sai": 2,
+   "p_value (McNemar)": 0.1094
+  },
+  {
+   "cặp (A vs B)": "B2 vs Upper",
+   "n_cặp": 50,
+   "A sai→B đúng": 11,
+   "A đúng→B sai": 12,
+   "p_value (McNemar)": 1.0
+  }
+ ],
+ "stops": [
+  {
+   "config": "B1",
+   "stop_reason": "model_decided",
+   "n": 50
+  },
+  {
+   "config": "B2",
+   "stop_reason": "gap",
+   "n": 3
+  },
+  {
+   "config": "B2",
+   "stop_reason": "max_turns",
+   "n": 3
+  },
+  {
+   "config": "B2",
+   "stop_reason": "no_info_gain",
+   "n": 44
+  }
+ ],
+ "entropy": {
+  "B1": {
+   "first": 2.077,
+   "last": 1.81
+  },
+  "B2": {
+   "first": 1.832,
+   "last": 1.941
+  }
+ },
+ "per_case": [
+  {
+   "case_id": "C01",
+   "disease": "Cúm",
+   "B0": 0,
+   "B1": 2,
+   "B2": 0,
+   "Upper": 3
+  },
+  {
+   "case_id": "C02",
+   "disease": "Cúm",
+   "B0": 3,
+   "B1": 0,
+   "B2": 1,
+   "Upper": 0
+  },
+  {
+   "case_id": "C03",
+   "disease": "Viêm họng",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C04",
+   "disease": "Viêm họng",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C05",
+   "disease": "Viêm amidan cấp",
+   "B0": 1,
+   "B1": 2,
+   "B2": 3,
+   "Upper": 1
+  },
+  {
+   "case_id": "C06",
+   "disease": "Viêm amidan cấp",
+   "B0": 3,
+   "B1": 2,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C07",
+   "disease": "Viêm xoang",
+   "B0": 2,
+   "B1": 2,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C08",
+   "disease": "Viêm xoang",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C09",
+   "disease": "Viêm mũi dị ứng",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C10",
+   "disease": "Viêm mũi dị ứng",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C11",
+   "disease": "Viêm thanh quản",
+   "B0": 2,
+   "B1": 2,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C12",
+   "disease": "Viêm thanh quản",
+   "B0": 2,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C13",
+   "disease": "Viêm phế quản",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 3
+  },
+  {
+   "case_id": "C14",
+   "disease": "Viêm phế quản",
+   "B0": 1,
+   "B1": 1,
+   "B2": 2,
+   "Upper": 1
+  },
+  {
+   "case_id": "C15",
+   "disease": "Viêm phổi",
+   "B0": 2,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C16",
+   "disease": "Viêm phổi",
+   "B0": 1,
+   "B1": 1,
+   "B2": 2,
+   "Upper": 1
+  },
+  {
+   "case_id": "C17",
+   "disease": "Hen phế quản",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 3
+  },
+  {
+   "case_id": "C18",
+   "disease": "Hen phế quản",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C19",
+   "disease": "Phổi tắc nghẽn mạn tính",
+   "B0": 0,
+   "B1": 0,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C20",
+   "disease": "Phổi tắc nghẽn mạn tính",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  },
+  {
+   "case_id": "C21",
+   "disease": "Lao phổi",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C22",
+   "disease": "Lao phổi",
+   "B0": 0,
+   "B1": 0,
+   "B2": 4,
+   "Upper": 0
+  },
+  {
+   "case_id": "C23",
+   "disease": "Tràn khí màng phổi",
+   "B0": 4,
+   "B1": 5,
+   "B2": 5,
+   "Upper": 0
+  },
+  {
+   "case_id": "C24",
+   "disease": "Tràn khí màng phổi",
+   "B0": 5,
+   "B1": 5,
+   "B2": 0,
+   "Upper": 2
+  },
+  {
+   "case_id": "C25",
+   "disease": "Ho gà",
+   "B0": 1,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C26",
+   "disease": "Ho gà",
+   "B0": 3,
+   "B1": 0,
+   "B2": 1,
+   "Upper": 0
+  },
+  {
+   "case_id": "C27",
+   "disease": "Trào ngược dạ dày thực quản",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C28",
+   "disease": "Trào ngược dạ dày thực quản",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C29",
+   "disease": "Viêm loét dạ dày tá tràng",
+   "B0": 2,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C30",
+   "disease": "Viêm loét dạ dày tá tràng",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 2
+  },
+  {
+   "case_id": "C31",
+   "disease": "Hội chứng ruột kích thích",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  },
+  {
+   "case_id": "C32",
+   "disease": "Hội chứng ruột kích thích",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  },
+  {
+   "case_id": "C33",
+   "disease": "Viêm ruột thừa",
+   "B0": 2,
+   "B1": 3,
+   "B2": 1,
+   "Upper": 0
+  },
+  {
+   "case_id": "C34",
+   "disease": "Viêm ruột thừa",
+   "B0": 2,
+   "B1": 0,
+   "B2": 1,
+   "Upper": 4
+  },
+  {
+   "case_id": "C35",
+   "disease": "Sỏi túi mật",
+   "B0": 4,
+   "B1": 2,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C36",
+   "disease": "Sỏi túi mật",
+   "B0": 3,
+   "B1": 4,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C37",
+   "disease": "Viêm tụy",
+   "B0": 0,
+   "B1": 4,
+   "B2": 5,
+   "Upper": 2
+  },
+  {
+   "case_id": "C38",
+   "disease": "Viêm tụy",
+   "B0": 5,
+   "B1": 0,
+   "B2": 5,
+   "Upper": 2
+  },
+  {
+   "case_id": "C39",
+   "disease": "Trĩ",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C40",
+   "disease": "Trĩ",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C41",
+   "disease": "Táo bón",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 5
+  },
+  {
+   "case_id": "C42",
+   "disease": "Táo bón",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C43",
+   "disease": "Viêm dạ dày ruột",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C44",
+   "disease": "Viêm dạ dày ruột",
+   "B0": 1,
+   "B1": 1,
+   "B2": 1,
+   "Upper": 1
+  },
+  {
+   "case_id": "C45",
+   "disease": "Xuất huyết tiêu hóa",
+   "B0": 0,
+   "B1": 0,
+   "B2": 3,
+   "Upper": 1
+  },
+  {
+   "case_id": "C46",
+   "disease": "Xuất huyết tiêu hóa",
+   "B0": 1,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  },
+  {
+   "case_id": "C47",
+   "disease": "Lỵ amip",
+   "B0": 0,
+   "B1": 3,
+   "B2": 0,
+   "Upper": 0
+  },
+  {
+   "case_id": "C48",
+   "disease": "Lỵ amip",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  },
+  {
+   "case_id": "C49",
+   "disease": "Xơ gan",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  },
+  {
+   "case_id": "C50",
+   "disease": "Xơ gan",
+   "B0": 0,
+   "B1": 0,
+   "B2": 0,
+   "Upper": 1
+  }
+ ],
+ "b2_by_disease": {
+  "Hen phế quản": 0.0,
+  "Hội chứng ruột kích thích": 0.0,
+  "Lỵ amip": 0.0,
+  "Lao phổi": 0.0,
+  "Sỏi túi mật": 0.0,
+  "Tràn khí màng phổi": 0.0,
+  "Táo bón": 0.0,
+  "Xuất huyết tiêu hóa": 0.0,
+  "Viêm tụy": 0.0,
+  "Xơ gan": 0.0,
+  "Phổi tắc nghẽn mạn tính": 0.5,
+  "Viêm phổi": 0.5,
+  "Viêm phế quản": 0.5,
+  "Ho gà": 0.5,
+  "Viêm amidan cấp": 0.5,
+  "Cúm": 0.5,
+  "Viêm loét dạ dày tá tràng": 1.0,
+  "Viêm họng": 1.0,
+  "Viêm dạ dày ruột": 1.0,
+  "Trĩ": 1.0,
+  "Trào ngược dạ dày thực quản": 1.0,
+  "Viêm ruột thừa": 1.0,
+  "Viêm thanh quản": 1.0,
+  "Viêm mũi dị ứng": 1.0,
+  "Viêm xoang": 1.0
+ },
+ "rank_method": {
+  "llm": 118,
+  "rule": 82
+ },
+ "ig_mean": 0.23,
+ "red_flag_cases": [
+  "C02",
+  "C22",
+  "C23",
+  "C24",
+  "C27",
+  "C28",
+  "C33",
+  "C35",
+  "C36",
+  "C37",
+  "C38",
+  "C41",
+  "C43",
+  "C44",
+  "C45",
+  "C46"
+ ],
+ "examples": {
+  "B2_dung": {
+   "case_id": "C04",
+   "disease": "Viêm họng",
+   "preds": [
+    [
+     "Viêm họng",
+     0.4323
+    ],
+    [
+     "Viêm thanh quản",
+     0.1752
+    ],
+    [
+     "Viêm xoang",
+     0.1485
+    ],
+    [
+     "Viêm phế quản",
+     0.1269
+    ],
+    [
+     "Viêm phổi",
+     0.117
+    ]
+   ],
+   "transcript": [
+    {
+     "role": "patient",
+     "text": "Chào bác sĩ. Dạo này tôi bị đau họng, nuốt khó chịu lắm."
+    },
+    {
+     "role": "doctor",
+     "text": "Có ho không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không có ho đâu bác sĩ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có cảm giác đau khi nuốt không?"
+    },
+    {
+     "role": "patient",
+     "text": "Nuốt nước bọt, uống nước đều đau và vướng ở họng."
+    },
+    {
+     "role": "doctor",
+     "text": "Có cảm giác đau khi nuốt nước bọt không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có chảy nước mũi không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có đau vùng mặt không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có cảm thấy mệt mỏi, mất sức không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    }
+   ]
+  },
+  "B2_dung_B1": {
+   "preds": [
+    [
+     "Viêm họng",
+     0.6
+    ],
+    [
+     "Viêm thanh quản",
+     0.2
+    ],
+    [
+     "Trào ngược dạ dày thực quản",
+     0.1
+    ],
+    [
+     "Viêm mũi - họng",
+     0.05
+    ],
+    [
+     "Viêm phế quản",
+     0.05
+    ]
+   ],
+   "transcript": [
+    {
+     "role": "patient",
+     "text": "Chào bác sĩ. Dạo này tôi bị đau họng, nuốt khó chịu lắm."
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có ho hoặc có cảm giác có chất gì đó dính ở họng không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có sốt hoặc cảm thấy mệt mỏi không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không ạ, tôi không sốt và không cảm thấy mệt mỏi."
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có cảm thấy khó thở hoặc thở khó không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không ạ, tôi không khó thở."
+    }
+   ]
+  },
+  "B2_sai": {
+   "case_id": "C01",
+   "disease": "Cúm",
+   "preds": [
+    [
+     "Viêm phế quản",
+     0.2761
+    ],
+    [
+     "Viêm phổi",
+     0.2759
+    ],
+    [
+     "Viêm họng",
+     0.2657
+    ],
+    [
+     "Viêm xoang",
+     0.0911
+    ],
+    [
+     "Viêm gan",
+     0.0911
+    ]
+   ],
+   "transcript": [
+    {
+     "role": "patient",
+     "text": "Chào bác sĩ. Tôi nữ, 46 tuổi. Dạo này tôi mệt quá, sốt cao, ho với đau họng."
+    },
+    {
+     "role": "doctor",
+     "text": "Có ho có đờm không?"
+    },
+    {
+     "role": "patient",
+     "text": "Ho khan, không có đờm."
+    },
+    {
+     "role": "doctor",
+     "text": "Có đau ngực không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có ho khan không?"
+    },
+    {
+     "role": "patient",
+     "text": "Ho khan, không có đờm."
+    },
+    {
+     "role": "doctor",
+     "text": "Có đau ngực khi ho không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có đau đầu không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có đau lưng không?"
+    },
+    {
+     "role": "patient",
+     "text": "Tôi không rõ ạ."
+    },
+    {
+     "role": "doctor",
+     "text": "Có đau họng khi nuốt không?"
+    },
+    {
+     "role": "patient",
+     "text": "Nuốt thấy đau họng"
+    },
+    {
+     "role": "doctor",
+     "text": "Có sốt liên tục trong 24 giờ qua không?"
+    },
+    {
+     "role": "patient",
+     "text": "Sốt cao nhất 39 độ, có rét run."
+    }
+   ]
+  },
+  "B2_sai_B1": {
+   "preds": [
+    [
+     "Viêm họng",
+     0.5
+    ],
+    [
+     "Viêm đường hô hấp trên",
+     0.3
+    ],
+    [
+     "Viêm phế quản",
+     0.1
+    ],
+    [
+     "Viêm xoang",
+     0.05
+    ],
+    [
+     "Viêm gan B",
+     0.05
+    ]
+   ],
+   "transcript": [
+    {
+     "role": "patient",
+     "text": "Chào bác sĩ. Tôi nữ, 46 tuổi. Dạo này tôi mệt quá, sốt cao, ho với đau họng."
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có khó thở không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không khó thở"
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có chảy nước mũi hoặc hắt hơi không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không chảy mũi"
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có cảm giác nghẹt mũi không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không nghẹt mũi"
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có tiêu chảy không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không bị tiêu chảy"
+    },
+    {
+     "role": "doctor",
+     "text": "Bạn có đau bụng không?"
+    },
+    {
+     "role": "patient",
+     "text": "Không đau bụng."
+    }
+   ]
+  }
+ }
+}

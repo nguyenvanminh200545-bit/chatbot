@@ -1,0 +1,2104 @@
+[
+ {
+  "case_id": "C01",
+  "meddies_id": "c69b0b45-25e2-4492-9589-7c5c7d3017cc",
+  "disease": "Cúm",
+  "age": 46,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi mệt quá, sốt cao, ho với đau họng.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng 3 ngày nay"
+   },
+   {
+    "id": "F2",
+    "text": "Sốt cao nhất 39 độ, có rét run"
+   },
+   {
+    "id": "F3",
+    "text": "Ho khan, không có đờm"
+   },
+   {
+    "id": "F4",
+    "text": "Nuốt thấy đau họng"
+   },
+   {
+    "id": "F5",
+    "text": "Có chảy mũi"
+   },
+   {
+    "id": "F6",
+    "text": "Đau nhức mình mẩy"
+   },
+   {
+    "id": "F7",
+    "text": "Sờ thấy hạch ở cổ, hơi đau"
+   },
+   {
+    "id": "F8",
+    "text": "Không khó thở"
+   },
+   {
+    "id": "F9",
+    "text": "Không buồn nôn"
+   },
+   {
+    "id": "F10",
+    "text": "Uống paracetamol thì hạ sốt một lúc rồi sốt lại"
+   },
+   {
+    "id": "F11",
+    "text": "Không có bệnh nền, không hút thuốc, không dị ứng thuốc"
+   },
+   {
+    "id": "F12",
+    "text": "Mệt đến mức không làm việc được"
+   }
+  ]
+ },
+ {
+  "case_id": "C02",
+  "meddies_id": "def267d4-818f-462e-bb05-a645708943c8",
+  "disease": "Cúm",
+  "age": 34,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Tôi thấy người mệt mỏi quá, sốt cao, ho khan và đau họng.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bắt đầu từ 2 ngày trước, sau khi đi giao hàng ngoài trời"
+   },
+   {
+    "id": "F2",
+    "text": "Sốt khoảng 38,5 độ, người nóng bừng, run lên"
+   },
+   {
+    "id": "F3",
+    "text": "Ho khan"
+   },
+   {
+    "id": "F4",
+    "text": "Đau họng, nuốt hơi khó"
+   },
+   {
+    "id": "F5",
+    "text": "Đau nhức người"
+   },
+   {
+    "id": "F6",
+    "text": "Sổ mũi một chút"
+   },
+   {
+    "id": "F7",
+    "text": "Không khó thở, không đau ngực"
+   },
+   {
+    "id": "F8",
+    "text": "Không buồn nôn"
+   },
+   {
+    "id": "F9",
+    "text": "Đã uống Hapacol 650 ngày 3 lần, không đỡ nhiều"
+   },
+   {
+    "id": "F10",
+    "text": "Không có bệnh nền"
+   }
+  ]
+ },
+ {
+  "case_id": "C03",
+  "meddies_id": "f27a7e58-6992-4851-9ab7-5521803bc978",
+  "disease": "Viêm họng",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em bị đau rát họng, ho khan, người mệt mỏi.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng 3-4 ngày"
+   },
+   {
+    "id": "F2",
+    "text": "Sốt nhẹ, người uể oải"
+   },
+   {
+    "id": "F3",
+    "text": "Nuốt nước bọt đau rát hơn nuốt thức ăn"
+   },
+   {
+    "id": "F4",
+    "text": "Sờ thấy hạch ở cổ hơi đau"
+   },
+   {
+    "id": "F5",
+    "text": "Amidan không thấy mủ hay chấm trắng"
+   },
+   {
+    "id": "F6",
+    "text": "Không khó thở, không tức ngực"
+   },
+   {
+    "id": "F7",
+    "text": "Ăn uống kém, ngủ không sâu vì ho và đau họng"
+   },
+   {
+    "id": "F8",
+    "text": "Đang tự uống thuốc ho, thuốc giảm đau mua ở tiệm"
+   },
+   {
+    "id": "F9",
+    "text": "Không có bệnh nền"
+   },
+   {
+    "id": "F10",
+    "text": "Gần đây nhiều người xung quanh bị ho sốt"
+   }
+  ]
+ },
+ {
+  "case_id": "C04",
+  "meddies_id": "6958aefa-f583-4614-b7f9-4af8ec90fbad",
+  "disease": "Viêm họng",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi bị đau họng, nuốt khó chịu lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Đau họng khoảng 3 ngày, đau liên tục"
+   },
+   {
+    "id": "F2",
+    "text": "Nuốt nước bọt, uống nước đều đau và vướng ở họng"
+   },
+   {
+    "id": "F3",
+    "text": "Nuốt miếng thức ăn to thấy đau và vướng, phải nhai kỹ"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F5",
+    "text": "Không ho, không sổ mũi"
+   },
+   {
+    "id": "F6",
+    "text": "Không khàn tiếng"
+   },
+   {
+    "id": "F7",
+    "text": "Không khó thở"
+   },
+   {
+    "id": "F8",
+    "text": "Hay làm vườn ngoài trời, tối về muộn"
+   },
+   {
+    "id": "F9",
+    "text": "Không bệnh nền, không dùng thuốc"
+   }
+  ]
+ },
+ {
+  "case_id": "C05",
+  "meddies_id": "dff153f6-eaa6-4238-9fe1-72eef8105ee6",
+  "disease": "Viêm amidan cấp",
+  "age": 19,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Em đang bị đau họng, nuốt khó chịu, người mệt và hơi sốt.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng 3 ngày"
+   },
+   {
+    "id": "F2",
+    "text": "Sốt nhẹ"
+   },
+   {
+    "id": "F3",
+    "text": "Ho khan"
+   },
+   {
+    "id": "F4",
+    "text": "Không sổ mũi"
+   },
+   {
+    "id": "F5",
+    "text": "Sưng hạch hai bên cổ, không đau lắm"
+   },
+   {
+    "id": "F6",
+    "text": "Soi gương thấy amidan hai bên sưng to, có đốm trắng mủ"
+   },
+   {
+    "id": "F7",
+    "text": "Tuần trước đá banh cùng một bạn đang bị ho và đau họng"
+   }
+  ]
+ },
+ {
+  "case_id": "C06",
+  "meddies_id": "d86ad303-51c3-4713-b084-aff562c548be",
+  "disease": "Viêm amidan cấp",
+  "age": 41,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi bị đau họng, nuốt khó chịu, người mệt và sốt nhẹ.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần 4 ngày"
+   },
+   {
+    "id": "F2",
+    "text": "Sốt khoảng 38 độ"
+   },
+   {
+    "id": "F3",
+    "text": "Hạch sưng hai bên góc hàm, ấn hơi đau"
+   },
+   {
+    "id": "F4",
+    "text": "Ho có đờm trắng đục"
+   },
+   {
+    "id": "F5",
+    "text": "Đã uống thuốc cảm cúm mua ở tiệm, không đỡ"
+   }
+  ]
+ },
+ {
+  "case_id": "C07",
+  "meddies_id": "a3828152-eb05-4620-9b2e-5a248efa9ff4",
+  "disease": "Viêm xoang",
+  "age": 21,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này em bị đau nhức vùng mặt, nghẹt mũi và chảy nước mũi nhiều.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bắt đầu khoảng 5 ngày trước, lúc đầu chỉ hắt hơi sổ mũi rồi nặng dần"
+   },
+   {
+    "id": "F2",
+    "text": "Đau nặng âm ỉ ở trán và hai bên má, mức 6-7/10"
+   },
+   {
+    "id": "F3",
+    "text": "Sốt nhẹ khoảng 37,5 độ"
+   },
+   {
+    "id": "F4",
+    "text": "Không đau đầu dữ dội, không cứng gáy"
+   },
+   {
+    "id": "F5",
+    "text": "Không dị ứng, không hen"
+   },
+   {
+    "id": "F6",
+    "text": "Chưa dùng thuốc, chỉ uống trà gừng và súc họng nước muối"
+   },
+   {
+    "id": "F7",
+    "text": "Hay đi làm về khuya, thời tiết thay đổi"
+   },
+   {
+    "id": "F8",
+    "text": "Mệt, đi làm về chỉ muốn nằm"
+   }
+  ]
+ },
+ {
+  "case_id": "C08",
+  "meddies_id": "407f5dc7-96bb-4039-ae82-d2c93921814f",
+  "disease": "Viêm xoang",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị đau nhức vùng mặt, nhất là hai bên má và trán.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Kèm nghẹt mũi, sổ mũi và đau đầu"
+   },
+   {
+    "id": "F2",
+    "text": "Kéo dài khoảng 2 tuần, gần như liên tục"
+   },
+   {
+    "id": "F3",
+    "text": "Sáng ngủ dậy đã thấy đau nhức và nghẹt mũi"
+   },
+   {
+    "id": "F4",
+    "text": "Dịch mũi màu vàng xanh, đặc quánh"
+   },
+   {
+    "id": "F5",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F6",
+    "text": "Làm văn phòng, ngồi phòng máy lạnh nhiều"
+   },
+   {
+    "id": "F7",
+    "text": "Khó tập trung làm việc vì đau đầu, nghẹt mũi"
+   }
+  ]
+ },
+ {
+  "case_id": "C09",
+  "meddies_id": "ec90fe35-b141-4daa-9ba4-bf748184e8c4",
+  "disease": "Viêm mũi dị ứng",
+  "age": 38,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị hắt hơi, ngứa mũi và chảy nước mũi lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị hơn một năm, thành từng đợt vài ngày"
+   },
+   {
+    "id": "F2",
+    "text": "Nặng hơn khi trời trở gió, se lạnh hoặc ra đường bụi"
+   },
+   {
+    "id": "F3",
+    "text": "Hắt hơi liên tục, nước mũi chảy ròng ròng"
+   },
+   {
+    "id": "F4",
+    "text": "Chảy nước mắt, ngứa mắt kèm theo"
+   },
+   {
+    "id": "F5",
+    "text": "Thỉnh thoảng ngạt mũi khi nằm, ngủ không sâu"
+   },
+   {
+    "id": "F6",
+    "text": "Không sốt, không đau họng"
+   }
+  ]
+ },
+ {
+  "case_id": "C10",
+  "meddies_id": "1f50dae9-014d-4e66-8b18-b9ad8d3291de",
+  "disease": "Viêm mũi dị ứng",
+  "age": 45,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị hắt hơi, ngứa mũi và chảy nước mũi lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần một năm, quanh năm không theo mùa"
+   },
+   {
+    "id": "F2",
+    "text": "Nước mũi trong suốt, không xanh vàng"
+   },
+   {
+    "id": "F3",
+    "text": "Mỗi lần hắt hơi cả chục cái"
+   },
+   {
+    "id": "F4",
+    "text": "Hay bị nhất vào buổi sáng ngủ dậy"
+   },
+   {
+    "id": "F5",
+    "text": "Không đau nhức vùng mặt"
+   },
+   {
+    "id": "F6",
+    "text": "Không hen, không chàm"
+   },
+   {
+    "id": "F7",
+    "text": "Dùng máy lạnh và quạt ở nhà, không nuôi thú cưng"
+   },
+   {
+    "id": "F8",
+    "text": "Đã thử thuốc xịt mũi và thuốc cảm, không đỡ"
+   },
+   {
+    "id": "F9",
+    "text": "Mệt, mất tập trung khi làm việc"
+   }
+  ]
+ },
+ {
+  "case_id": "C11",
+  "meddies_id": "d8313230-8034-441c-bd88-f7d2d93c6964",
+  "disease": "Viêm thanh quản",
+  "age": 44,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi bị khàn tiếng, ho khan và đau rát cổ họng.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Kéo dài gần hai tuần"
+   },
+   {
+    "id": "F2",
+    "text": "Nặng hơn vào cuối ngày sau khi nói chuyện nhiều ở quán ăn"
+   },
+   {
+    "id": "F3",
+    "text": "Nghỉ ngơi đỡ hơn nhưng sáng dậy vẫn khàn"
+   },
+   {
+    "id": "F4",
+    "text": "Cảm giác bỏng rát trong họng, mức 5-6/10"
+   },
+   {
+    "id": "F5",
+    "text": "Không khó nuốt, không ho ra máu, không sờ thấy khối ở cổ"
+   },
+   {
+    "id": "F6",
+    "text": "Không trào ngược dạ dày, không hen, không bệnh tim"
+   },
+   {
+    "id": "F7",
+    "text": "Không hút thuốc, thỉnh thoảng uống rượu bia khi tiếp khách"
+   }
+  ]
+ },
+ {
+  "case_id": "C12",
+  "meddies_id": "2dcd744e-a882-424d-be1f-580edc49a4a5",
+  "disease": "Viêm thanh quản",
+  "age": 28,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em bị khàn tiếng, ho khan và hơi đau rát cổ họng.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng 2 tuần, không liên tục"
+   },
+   {
+    "id": "F2",
+    "text": "Nặng hơn vào chiều tối những hôm phải họp, nói nhiều"
+   },
+   {
+    "id": "F3",
+    "text": "Làm lập trình viên, hay họp và trao đổi với nhóm"
+   },
+   {
+    "id": "F4",
+    "text": "Hụt hơi khi nói nhiều"
+   },
+   {
+    "id": "F5",
+    "text": "Cảm giác vướng ở họng, hay phải khạc để thông cổ"
+   },
+   {
+    "id": "F6",
+    "text": "Không sốt, không đau người"
+   },
+   {
+    "id": "F7",
+    "text": "Không khó thở, không khó nuốt"
+   },
+   {
+    "id": "F8",
+    "text": "Không hút thuốc, cuối tuần thỉnh thoảng uống bia"
+   },
+   {
+    "id": "F9",
+    "text": "Hay thức khuya chạy deadline"
+   }
+  ]
+ },
+ {
+  "case_id": "C13",
+  "meddies_id": "70bc755a-d778-4e8b-ba64-779a5e90ea17",
+  "disease": "Viêm phế quản",
+  "age": 34,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi ho nhiều, có đờm, người mệt mỏi.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng 1 tuần, đang nặng dần"
+   },
+   {
+    "id": "F2",
+    "text": "Đờm màu xanh lá cây"
+   },
+   {
+    "id": "F3",
+    "text": "Khó thở khi leo cầu thang hoặc đi bộ nhanh, phải dừng nghỉ"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt cao"
+   },
+   {
+    "id": "F5",
+    "text": "Hơi rát họng"
+   },
+   {
+    "id": "F6",
+    "text": "Làm nhân viên IT, hay chạy bộ, đạp xe nhưng phải ngừng vì bệnh"
+   }
+  ]
+ },
+ {
+  "case_id": "C14",
+  "meddies_id": "b38516e0-b4a6-4348-9209-14de6935d6f3",
+  "disease": "Viêm phế quản",
+  "age": 26,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em ho nhiều lắm, có đờm, người mệt mỏi.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bắt đầu ho khoảng 4 ngày trước"
+   },
+   {
+    "id": "F2",
+    "text": "Đờm màu xanh và vàng, không có máu"
+   },
+   {
+    "id": "F3",
+    "text": "Khó thở khi đi lại nhiều hay leo cầu thang, nghỉ thì bình thường"
+   },
+   {
+    "id": "F4",
+    "text": "Sốt nhẹ khoảng 38 độ"
+   },
+   {
+    "id": "F5",
+    "text": "Đau nhức người"
+   },
+   {
+    "id": "F6",
+    "text": "Không đau ngực, chỉ thấy nặng ngực nhẹ"
+   },
+   {
+    "id": "F7",
+    "text": "Gần đây tiếp xúc đồng nghiệp bị ho"
+   },
+   {
+    "id": "F8",
+    "text": "Đang uống Panadol Cold Flu"
+   },
+   {
+    "id": "F9",
+    "text": "Không có bệnh nền, không dị ứng thuốc"
+   }
+  ]
+ },
+ {
+  "case_id": "C15",
+  "meddies_id": "051350ef-df0b-4555-abe7-440afb91db3f",
+  "disease": "Viêm phổi",
+  "age": null,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi ho nhiều, có đờm xanh, người mệt mỏi và hơi khó thở.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng một tuần"
+   },
+   {
+    "id": "F2",
+    "text": "Hay sốt về chiều"
+   },
+   {
+    "id": "F3",
+    "text": "Leo cầu thang lên lầu hai đã thở gấp và mệt"
+   },
+   {
+    "id": "F4",
+    "text": "Bình thường khỏe, ít khi ốm vặt"
+   }
+  ]
+ },
+ {
+  "case_id": "C16",
+  "meddies_id": "a59d09d1-967c-43ad-868b-b97873e2d9fb",
+  "disease": "Viêm phổi",
+  "age": 8,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này cháu bị ho, sốt và khó thở ạ.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Ho có đờm màu xanh"
+   },
+   {
+    "id": "F2",
+    "text": "Sốt khoảng 38 độ"
+   },
+   {
+    "id": "F3",
+    "text": "Thở nhanh hơn bình thường, cảm giác không đủ không khí"
+   },
+   {
+    "id": "F4",
+    "text": "Không đau ngực"
+   },
+   {
+    "id": "F5",
+    "text": "Không thấy ngực hay bụng bị kéo lõm"
+   },
+   {
+    "id": "F6",
+    "text": "Rất mệt, chỉ nằm một chỗ, vẫn uống nước được"
+   },
+   {
+    "id": "F7",
+    "text": "Ăn kém vì không thấy đói"
+   },
+   {
+    "id": "F8",
+    "text": "Mẹ bị ho và sổ mũi từ tuần trước"
+   }
+  ]
+ },
+ {
+  "case_id": "C17",
+  "meddies_id": "13bfddc6-c1b1-44a9-9d48-1ab7ff1af2fe",
+  "disease": "Hen phế quản",
+  "age": 15,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em hay bị khó thở và ho nhiều, nhất là lúc chạy thể dục hoặc khi trời lạnh.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Cảm giác như bị thít chặt ngực, thở không ra hơi"
+   },
+   {
+    "id": "F2",
+    "text": "Ho khan"
+   },
+   {
+    "id": "F3",
+    "text": "Mỗi cơn kéo dài 5-10 phút"
+   },
+   {
+    "id": "F4",
+    "text": "Bị khoảng 2-3 lần mỗi tuần, thường khi đá banh hoặc chạy bộ"
+   },
+   {
+    "id": "F5",
+    "text": "Nhà nuôi mèo; dọn chuồng mèo hay vuốt mèo thì ngứa mắt, hắt hơi"
+   },
+   {
+    "id": "F6",
+    "text": "Trước đây chưa từng được chẩn đoán hen hay dị ứng"
+   }
+  ]
+ },
+ {
+  "case_id": "C18",
+  "meddies_id": "bfdda10e-6bbe-4f55-818c-da505e22bc80",
+  "disease": "Hen phế quản",
+  "age": 42,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị khó thở, ho nhiều về đêm, cảm giác như thắt lại ở ngực.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Cơn khó thở hay xảy ra ban đêm khi ngủ, có khi phải dậy ngồi thở"
+   },
+   {
+    "id": "F2",
+    "text": "Mỗi cơn kéo dài khoảng 1-2 tiếng"
+   },
+   {
+    "id": "F3",
+    "text": "Ban ngày thỉnh thoảng thở khò khè, nhất là khi trời lạnh hoặc ngửi hóa chất mạnh"
+   },
+   {
+    "id": "F4",
+    "text": "Ho khan, không đờm"
+   },
+   {
+    "id": "F5",
+    "text": "Hay ngứa mắt, chảy nước mũi khi thay đổi thời tiết"
+   },
+   {
+    "id": "F6",
+    "text": "Không hút thuốc"
+   },
+   {
+    "id": "F7",
+    "text": "Không phù chân"
+   },
+   {
+    "id": "F8",
+    "text": "Không có tiền sử bệnh tim hay hen từ nhỏ"
+   },
+   {
+    "id": "F9",
+    "text": "Làm văn phòng, đôi khi tiếp xúc mực in và hóa chất vệ sinh máy"
+   }
+  ]
+ },
+ {
+  "case_id": "C19",
+  "meddies_id": "fb55456d-e113-4e4f-8f2b-c8d1d00df938",
+  "disease": "Phổi tắc nghẽn mạn tính",
+  "age": 52,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay khó thở, ho nhiều, nhất là lúc sáng sớm và sau khi làm việc mệt.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Ho có đờm trắng kéo dài khoảng 3 tháng"
+   },
+   {
+    "id": "F2",
+    "text": "Mức khó thở khoảng 5/10"
+   },
+   {
+    "id": "F3",
+    "text": "Từng hút thuốc lá 20 năm, đã bỏ được 5 năm"
+   },
+   {
+    "id": "F4",
+    "text": "Hay ho về đêm, có khi thức dậy vì khó thở, nằm gối cao thì đỡ hơn"
+   },
+   {
+    "id": "F5",
+    "text": "Không cao huyết áp, tiểu đường hay bệnh tim"
+   },
+   {
+    "id": "F6",
+    "text": "Không trào ngược dạ dày"
+   },
+   {
+    "id": "F7",
+    "text": "Không dùng thuốc thường xuyên"
+   }
+  ]
+ },
+ {
+  "case_id": "C20",
+  "meddies_id": "caace0df-48c4-4d0d-a508-bb35484d1411",
+  "disease": "Phổi tắc nghẽn mạn tính",
+  "age": 40,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay khó thở và ho nhiều, nhất là lúc làm việc nhà hay đi lại nhiều.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần 1 năm"
+   },
+   {
+    "id": "F2",
+    "text": "Leo cầu thang một chút đã mệt, phải nghỉ mới dễ chịu"
+   },
+   {
+    "id": "F3",
+    "text": "Ho có đờm trắng, hay ho"
+   },
+   {
+    "id": "F4",
+    "text": "Từng hút thuốc lá nhiều năm, đã bỏ được 5 năm"
+   },
+   {
+    "id": "F5",
+    "text": "Trước đây từng được nói là bị viêm phế quản"
+   },
+   {
+    "id": "F6",
+    "text": "Không đau ngực, không phù chân"
+   },
+   {
+    "id": "F7",
+    "text": "Không sút cân, không sốt"
+   }
+  ]
+ },
+ {
+  "case_id": "C21",
+  "meddies_id": "442c19eb-439e-4406-aa5b-903198b2b541",
+  "disease": "Lao phổi",
+  "age": 42,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi ho nhiều, có đờm và hay sốt về chiều, người mệt mỏi lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Kéo dài gần 2 tháng"
+   },
+   {
+    "id": "F2",
+    "text": "Đờm màu vàng, có khi lẫn chút máu"
+   },
+   {
+    "id": "F3",
+    "text": "Sút khoảng 2kg"
+   },
+   {
+    "id": "F4",
+    "text": "Ban đêm hay vã mồ hôi ướt áo"
+   }
+  ]
+ },
+ {
+  "case_id": "C22",
+  "meddies_id": "3ac75ae4-011e-455c-aac9-43b41aeb8f37",
+  "disease": "Lao phổi",
+  "age": 32,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi ho rất nhiều, có đờm, người mệt mỏi.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Thỉnh thoảng ho ra ít máu đỏ tươi lẫn trong đờm, thường buổi sáng khi ho mạnh"
+   },
+   {
+    "id": "F2",
+    "text": "Hay sốt về chiều"
+   },
+   {
+    "id": "F3",
+    "text": "Sút cân không rõ lý do"
+   },
+   {
+    "id": "F4",
+    "text": "Không đau ngực, không khó thở"
+   },
+   {
+    "id": "F5",
+    "text": "Không hút thuốc, không tiếp xúc khói thuốc"
+   },
+   {
+    "id": "F6",
+    "text": "Không biết có tiếp xúc người bệnh lao"
+   },
+   {
+    "id": "F7",
+    "text": "Không bệnh nền, không dùng thuốc thường xuyên"
+   }
+  ]
+ },
+ {
+  "case_id": "C23",
+  "meddies_id": "827f785d-2b50-464f-a8cd-8adf74bb2e95",
+  "disease": "Tràn khí màng phổi",
+  "age": 16,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Em đang bị đau ngực dữ dội và khó thở lắm ạ.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Cảm giác như bị thít chặt lồng ngực, mỗi lần thở là đau"
+   },
+   {
+    "id": "F2",
+    "text": "Ho khan"
+   },
+   {
+    "id": "F3",
+    "text": "Đang ở một mình trong khu trọ"
+   },
+   {
+    "id": "F4",
+    "text": "Là học sinh, không có bảo hiểm y tế, rất sợ"
+   }
+  ]
+ },
+ {
+  "case_id": "C24",
+  "meddies_id": "43ae1db8-65e3-422a-a50d-4bd29937e8d2",
+  "disease": "Tràn khí màng phổi",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em thấy hơi khó thở và đau nhói ở ngực.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bắt đầu khoảng 3-4 ngày trước"
+   },
+   {
+    "id": "F2",
+    "text": "Đau nhói ngực trái như kim châm, đau hơn khi ho hay hít sâu"
+   },
+   {
+    "id": "F3",
+    "text": "Thở gấp hơn bình thường, mệt hơn khi làm việc nặng"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt, không ho ra máu"
+   },
+   {
+    "id": "F5",
+    "text": "Không có chấn thương ngực"
+   },
+   {
+    "id": "F6",
+    "text": "Không có tiền sử bệnh tim hay phổi"
+   },
+   {
+    "id": "F7",
+    "text": "Làm thợ sửa chữa, tiếp xúc bụi kim loại nhưng có đeo khẩu trang"
+   },
+   {
+    "id": "F8",
+    "text": "Không sút cân, không chán ăn, không sốt về chiều"
+   }
+  ]
+ },
+ {
+  "case_id": "C25",
+  "meddies_id": "e4e4313e-2de2-4d95-8263-d465e7e1b791",
+  "disease": "Ho gà",
+  "age": 34,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi bị ho rất lâu, ho thành cơn, đặc biệt là ban đêm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Kéo dài khoảng 3 tuần, lúc đầu ho nhẹ rồi thành từng cơn dồn dập"
+   },
+   {
+    "id": "F2",
+    "text": "Có khi ho đến nôn ói"
+   },
+   {
+    "id": "F3",
+    "text": "Đờm trong và dính"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt, không đau ngực"
+   },
+   {
+    "id": "F5",
+    "text": "Mệt mỏi, hơi thở ngắn hơn bình thường"
+   },
+   {
+    "id": "F6",
+    "text": "Không hen, không dị ứng"
+   },
+   {
+    "id": "F7",
+    "text": "Không chảy mũi, ngứa mắt hay hắt hơi"
+   },
+   {
+    "id": "F8",
+    "text": "Không ợ nóng, trào ngược"
+   },
+   {
+    "id": "F9",
+    "text": "Không sút cân"
+   },
+   {
+    "id": "F10",
+    "text": "Gần đây đi công tác vùng nông thôn"
+   }
+  ]
+ },
+ {
+  "case_id": "C26",
+  "meddies_id": "da29f64e-6ae5-4052-97f8-4e8bdcccc990",
+  "disease": "Ho gà",
+  "age": 34,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em ho nhiều quá, ho thành cơn, ho xong là mệt đứt hơi.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Kéo dài hơn 2 tuần"
+   },
+   {
+    "id": "F2",
+    "text": "Chủ yếu ho khan, ngứa họng, thỉnh thoảng có đờm trong dính"
+   },
+   {
+    "id": "F3",
+    "text": "Ho xong kiệt sức, hơi chóng mặt"
+   },
+   {
+    "id": "F4",
+    "text": "Chán ăn, uể oải"
+   },
+   {
+    "id": "F5",
+    "text": "Không đau ngực, không khó thở lúc bình thường"
+   },
+   {
+    "id": "F6",
+    "text": "Đã tự uống thuốc ho và kháng sinh một tuần không đỡ"
+   },
+   {
+    "id": "F7",
+    "text": "Không dị ứng, không hen, không nuôi thú cưng"
+   },
+   {
+    "id": "F8",
+    "text": "Làm việc trong xưởng cơ khí"
+   },
+   {
+    "id": "F9",
+    "text": "Không có bệnh nền"
+   }
+  ]
+ },
+ {
+  "case_id": "C27",
+  "meddies_id": "f748a03a-2963-4c2e-982a-5ce252871ab8",
+  "disease": "Trào ngược dạ dày thực quản",
+  "age": 68,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi hay bị ợ nóng, cảm giác như axit trào lên cổ họng.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần một năm, dạo này gần như ngày nào cũng bị"
+   },
+   {
+    "id": "F2",
+    "text": "Hay xảy ra sau khi ăn no, sau bữa tối hoặc khi nằm xuống"
+   },
+   {
+    "id": "F3",
+    "text": "Nóng rát ở ngực và cổ họng, có khi ho khan"
+   },
+   {
+    "id": "F4",
+    "text": "Hay thức giấc giữa đêm vì ợ nóng"
+   },
+   {
+    "id": "F5",
+    "text": "Không đau bụng, không khó nuốt"
+   },
+   {
+    "id": "F6",
+    "text": "Hay ăn tối muộn rồi nằm ngay"
+   },
+   {
+    "id": "F7",
+    "text": "Uống chút rượu vang bữa tối, gần đây tăng cân"
+   },
+   {
+    "id": "F8",
+    "text": "Có cao huyết áp đang dùng thuốc"
+   }
+  ]
+ },
+ {
+  "case_id": "C28",
+  "meddies_id": "5c080a3d-85f5-43a6-b964-7ecb6a3dea07",
+  "disease": "Trào ngược dạ dày thực quản",
+  "age": 31,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em hay bị ợ nóng và đau rát ở ngực.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Hay bị sau khi ăn no hoặc khi nằm xuống"
+   },
+   {
+    "id": "F2",
+    "text": "Rát như có lửa trong ngực, không lan đi đâu"
+   },
+   {
+    "id": "F3",
+    "text": "Nằm xuống là khó chịu, phải kê gối cao mới ngủ được"
+   },
+   {
+    "id": "F4",
+    "text": "Không ho, không khàn giọng"
+   },
+   {
+    "id": "F5",
+    "text": "Không đau bụng, không khó tiêu"
+   },
+   {
+    "id": "F6",
+    "text": "Không hút thuốc, không uống rượu, không ăn khuya"
+   },
+   {
+    "id": "F7",
+    "text": "Công việc dạo này căng thẳng"
+   }
+  ]
+ },
+ {
+  "case_id": "C29",
+  "meddies_id": "f1211e7d-0272-465d-839b-dfb406d7f4b3",
+  "disease": "Viêm loét dạ dày tá tràng",
+  "age": 44,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị đau bụng trên, cồn cào lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần 2 tháng, dạo này gần như ngày nào cũng đau, nhất là buổi tối"
+   },
+   {
+    "id": "F2",
+    "text": "Đau cồn cào như có lửa, ngay dưới xương ức, không lan"
+   },
+   {
+    "id": "F3",
+    "text": "Đau khi đói, ăn vào thì đỡ nhưng có khi lại đầy bụng"
+   },
+   {
+    "id": "F4",
+    "text": "Mức đau 5-6/10"
+   },
+   {
+    "id": "F5",
+    "text": "Buồn nôn, ợ hơi, chưa nôn"
+   },
+   {
+    "id": "F6",
+    "text": "Không nôn ra máu, phân màu nâu bình thường"
+   },
+   {
+    "id": "F7",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F8",
+    "text": "Sút gần 2kg trong 2 tháng"
+   },
+   {
+    "id": "F9",
+    "text": "Không uống rượu, không hút thuốc"
+   },
+   {
+    "id": "F10",
+    "text": "Công việc áp lực, học thêm buổi tối"
+   },
+   {
+    "id": "F11",
+    "text": "Thỉnh thoảng uống thuốc đau đầu"
+   }
+  ]
+ },
+ {
+  "case_id": "C30",
+  "meddies_id": "e19429e8-6a36-44f7-98b7-dafe02285fa2",
+  "disease": "Viêm loét dạ dày tá tràng",
+  "age": 48,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi hay bị đau bụng, nhất là vào ban đêm và lúc đói.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Đau âm ỉ, quặn lại ở bụng trên ngay dưới xương ức"
+   },
+   {
+    "id": "F2",
+    "text": "Đau làm tỉnh giấc ban đêm"
+   },
+   {
+    "id": "F3",
+    "text": "Hay đau khoảng 2-3 tiếng sau ăn hoặc khi quá giờ ăn, ăn nhẹ thì đỡ"
+   },
+   {
+    "id": "F4",
+    "text": "Thỉnh thoảng ợ nóng sau ăn no hoặc uống cà phê"
+   },
+   {
+    "id": "F5",
+    "text": "Đầy bụng, khó tiêu"
+   },
+   {
+    "id": "F6",
+    "text": "Không nôn, không đi ngoài phân đen"
+   },
+   {
+    "id": "F7",
+    "text": "Chán ăn, mệt mỏi"
+   },
+   {
+    "id": "F8",
+    "text": "Cao huyết áp, đang uống Amlodipine 5mg"
+   },
+   {
+    "id": "F9",
+    "text": "Không hút thuốc, thỉnh thoảng uống bia khi tiệc tùng"
+   }
+  ]
+ },
+ {
+  "case_id": "C31",
+  "meddies_id": "c9c359bc-76bd-4b76-8f40-e2cf6d06ebac",
+  "disease": "Hội chứng ruột kích thích",
+  "age": 26,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này em hay bị đau bụng, đầy hơi và đi vệ sinh thất thường lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Kéo dài gần 2 tháng"
+   },
+   {
+    "id": "F2",
+    "text": "Có hôm táo bón 2-3 ngày mới đi, phân khô rắn; có hôm đi nhiều lần phân lỏng"
+   },
+   {
+    "id": "F3",
+    "text": "Đau âm ỉ dai dẳng vùng bụng dưới"
+   },
+   {
+    "id": "F4",
+    "text": "Hay có cảm giác đi không hết phân"
+   },
+   {
+    "id": "F5",
+    "text": "Không sút cân, nhưng chán ăn và mệt"
+   },
+   {
+    "id": "F6",
+    "text": "Chưa từng có bệnh đường ruột"
+   },
+   {
+    "id": "F7",
+    "text": "Công việc bưu điện hay chạy deadline, căng thẳng"
+   },
+   {
+    "id": "F8",
+    "text": "Không hút thuốc, cuối tuần thỉnh thoảng uống bia"
+   }
+  ]
+ },
+ {
+  "case_id": "C32",
+  "meddies_id": "9577ad9e-fa33-4772-ab7e-87214275e9ec",
+  "disease": "Hội chứng ruột kích thích",
+  "age": 17,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Em hay bị đau quặn bụng và đi ngoài phân lỏng, nhất là mỗi khi học bài hay đi thi.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Đau thường xuất hiện 1-2 tiếng trước khi vào phòng thi"
+   },
+   {
+    "id": "F2",
+    "text": "Đau quặn thắt ở bụng dưới, đi ngoài xong thì đỡ"
+   },
+   {
+    "id": "F3",
+    "text": "Hay đầy hơi"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt, không có máu trong phân"
+   },
+   {
+    "id": "F5",
+    "text": "Không sút cân"
+   },
+   {
+    "id": "F6",
+    "text": "Không dị ứng thức ăn, không dùng thuốc"
+   },
+   {
+    "id": "F7",
+    "text": "Hay lo âu, khó ngủ, đau đầu và tim đập nhanh khi hồi hộp"
+   },
+   {
+    "id": "F8",
+    "text": "Học lớp 11, đang ôn thi"
+   }
+  ]
+ },
+ {
+  "case_id": "C33",
+  "meddies_id": "2f3e1e99-9fd2-4876-83fb-d32267396532",
+  "disease": "Viêm ruột thừa",
+  "age": 48,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Mấy hôm nay tôi bị đau bụng dữ dội quá.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Cơn đau bắt đầu ở quanh rốn rồi di chuyển xuống dưới bên phải"
+   },
+   {
+    "id": "F2",
+    "text": "Đau nhói, rất dữ dội, khoảng 8/10, phải nằm cong người"
+   },
+   {
+    "id": "F3",
+    "text": "Buồn nôn nhiều nhưng chưa nôn"
+   },
+   {
+    "id": "F4",
+    "text": "Chán ăn"
+   },
+   {
+    "id": "F5",
+    "text": "Sốt nhẹ, người nóng ran"
+   },
+   {
+    "id": "F6",
+    "text": "Không trung tiện được, bụng đầy hơi"
+   },
+   {
+    "id": "F7",
+    "text": "Vẫn đi đại tiện, phân bình thường"
+   },
+   {
+    "id": "F8",
+    "text": "Không có bệnh nền, không dùng thuốc"
+   },
+   {
+    "id": "F9",
+    "text": "Không đi lại hay làm việc được"
+   }
+  ]
+ },
+ {
+  "case_id": "C34",
+  "meddies_id": "1d231ba9-2707-4c13-8f43-b1f3d7ccce89",
+  "disease": "Viêm ruột thừa",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Tôi đau bụng quá, đau dữ dội luôn.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Đau quanh rốn rồi chuyển xuống dưới bên phải"
+   },
+   {
+    "id": "F2",
+    "text": "Bắt đầu từ tối qua"
+   },
+   {
+    "id": "F3",
+    "text": "Mức đau khoảng 8/10"
+   },
+   {
+    "id": "F4",
+    "text": "Buồn nôn, chưa nôn"
+   },
+   {
+    "id": "F5",
+    "text": "Sốt 38 độ"
+   },
+   {
+    "id": "F6",
+    "text": "Bụng có vẻ hơi cứng, không dám ấn mạnh"
+   },
+   {
+    "id": "F7",
+    "text": "Đi lại rất khó, chỉ nằm một chỗ"
+   },
+   {
+    "id": "F8",
+    "text": "Không bệnh nền, không dị ứng thuốc"
+   }
+  ]
+ },
+ {
+  "case_id": "C35",
+  "meddies_id": "233611e3-1f5f-4f91-a85d-710b08753da2",
+  "disease": "Sỏi túi mật",
+  "age": 21,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này em hay bị đau bụng dữ dội ở phía trên bên phải.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Hay đau sau khi ăn bữa nhiều dầu mỡ"
+   },
+   {
+    "id": "F2",
+    "text": "Bắt đầu khoảng 3 tháng nay, gần đây 2-3 lần mỗi tuần"
+   },
+   {
+    "id": "F3",
+    "text": "Mỗi cơn kéo dài 1-2 tiếng, đau quặn khoảng 7/10"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt, không vàng da, không nôn"
+   },
+   {
+    "id": "F5",
+    "text": "Không có bệnh gan mật hay tiểu đường"
+   },
+   {
+    "id": "F6",
+    "text": "Dạo này hay ăn hàng, ăn nhiều đồ chiên rán"
+   },
+   {
+    "id": "F7",
+    "text": "Không dùng thuốc thường xuyên"
+   }
+  ]
+ },
+ {
+  "case_id": "C36",
+  "meddies_id": "9f342fd8-01f9-4824-bf2e-f212d6e47997",
+  "disease": "Sỏi túi mật",
+  "age": 26,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này em hay bị đau bụng dữ dội ở phía trên bên phải.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Hay đau sau khi ăn món nhiều dầu mỡ"
+   },
+   {
+    "id": "F2",
+    "text": "Thỉnh thoảng bị trong hơn một năm nay"
+   },
+   {
+    "id": "F3",
+    "text": "Mỗi cơn kéo dài 2-3 tiếng, khoảng 7/10"
+   },
+   {
+    "id": "F4",
+    "text": "Đau quặn thắt, có khi lan ra sau lưng và vai phải"
+   },
+   {
+    "id": "F5",
+    "text": "Buồn nôn, ợ hơi, chướng bụng sau ăn"
+   },
+   {
+    "id": "F6",
+    "text": "Không sốt, không rét run, không vàng da mắt"
+   },
+   {
+    "id": "F7",
+    "text": "Phân màu bình thường"
+   },
+   {
+    "id": "F8",
+    "text": "Không uống rượu, không hút thuốc"
+   },
+   {
+    "id": "F9",
+    "text": "Cơn đau không liên quan chu kỳ kinh"
+   },
+   {
+    "id": "F10",
+    "text": "Cân nặng ổn định"
+   }
+  ]
+ },
+ {
+  "case_id": "C37",
+  "meddies_id": "826747bc-aa23-46b5-8c88-fc32f1a382fb",
+  "disease": "Viêm tụy",
+  "age": 26,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này em hay bị đau bụng dữ dội ở vùng trên rốn.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Cơn đau lan ra sau lưng"
+   },
+   {
+    "id": "F2",
+    "text": "Buồn nôn và nôn ói"
+   },
+   {
+    "id": "F3",
+    "text": "Hay đau sau khi ăn món nhiều dầu mỡ, nhất là sau bữa tối"
+   },
+   {
+    "id": "F4",
+    "text": "Đau dữ dội khoảng 8/10, phải nằm gập người mới đỡ"
+   },
+   {
+    "id": "F5",
+    "text": "Bị khoảng 2 tuần, mỗi cơn kéo dài 2-3 tiếng"
+   },
+   {
+    "id": "F6",
+    "text": "Không sốt, không vàng da, không khó thở"
+   },
+   {
+    "id": "F7",
+    "text": "Không có bệnh nền"
+   },
+   {
+    "id": "F8",
+    "text": "Đang uống paracetamol giảm đau"
+   }
+  ]
+ },
+ {
+  "case_id": "C38",
+  "meddies_id": "01daea31-d422-42e2-acc4-a96328a3a7c8",
+  "disease": "Viêm tụy",
+  "age": 30,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Tôi đang bị đau bụng dữ dội ở vùng trên rốn.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bắt đầu khoảng 4 tiếng trước, sau bữa tối nhiều dầu mỡ"
+   },
+   {
+    "id": "F2",
+    "text": "Nôn ói liên tục"
+   },
+   {
+    "id": "F3",
+    "text": "Sốt nhẹ"
+   },
+   {
+    "id": "F4",
+    "text": "Mức đau khoảng 8/10"
+   },
+   {
+    "id": "F5",
+    "text": "Tối qua uống rượu bia khá nhiều"
+   },
+   {
+    "id": "F6",
+    "text": "Không khó thở, không đau ngực"
+   },
+   {
+    "id": "F7",
+    "text": "Không tiêu chảy, không táo bón"
+   },
+   {
+    "id": "F8",
+    "text": "Không có bệnh nền, không dùng thuốc"
+   }
+  ]
+ },
+ {
+  "case_id": "C39",
+  "meddies_id": "4e6b7884-e07b-4b92-9b0f-d53889ff4e83",
+  "disease": "Trĩ",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị đau rát và chảy máu khi đi vệ sinh.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị khoảng 2-3 tháng"
+   },
+   {
+    "id": "F2",
+    "text": "Máu đỏ tươi dính giấy và một ít trong bồn cầu"
+   },
+   {
+    "id": "F3",
+    "text": "Đau rát ở hậu môn sau mỗi lần đi"
+   },
+   {
+    "id": "F4",
+    "text": "Táo bón gần như mỗi ngày, phân khô cứng, phải rặn nhiều"
+   },
+   {
+    "id": "F5",
+    "text": "Không có bệnh nền, không dùng thuốc"
+   },
+   {
+    "id": "F6",
+    "text": "Rất lo sợ bị ung thư"
+   }
+  ]
+ },
+ {
+  "case_id": "C40",
+  "meddies_id": "611d5a74-28ed-4502-90e6-eb76769d1260",
+  "disease": "Trĩ",
+  "age": 18,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này em hơi khó chịu ở vùng hậu môn, đi vệ sinh ra máu.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần 2 tháng"
+   },
+   {
+    "id": "F2",
+    "text": "Máu đỏ tươi, chỉ dính chút trên giấy"
+   },
+   {
+    "id": "F3",
+    "text": "Thỉnh thoảng táo bón, phân cứng, phải rặn nhiều"
+   },
+   {
+    "id": "F4",
+    "text": "Ngứa và đau rát hậu môn sau khi đi"
+   },
+   {
+    "id": "F5",
+    "text": "Không sốt, không sút cân, không mệt"
+   },
+   {
+    "id": "F6",
+    "text": "Ăn rất ít rau, uống ít nước"
+   }
+  ]
+ },
+ {
+  "case_id": "C41",
+  "meddies_id": "f87af977-478d-4974-8909-f822cfab9faa",
+  "disease": "Táo bón",
+  "age": 61,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Tôi thấy khó chịu trong người, đi vệ sinh khó khăn quá.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Phải rặn nhiều mà vẫn không ra, cảm giác phân bị chặn lại"
+   },
+   {
+    "id": "F2",
+    "text": "Bụng đầy hơi khó chịu"
+   },
+   {
+    "id": "F3",
+    "text": "Bị gần một tuần"
+   },
+   {
+    "id": "F4",
+    "text": "Uống nhiều nước đỡ chút ít"
+   },
+   {
+    "id": "F5",
+    "text": "Không có máu trong phân, phân không đen"
+   },
+   {
+    "id": "F6",
+    "text": "Không sút cân, không đau bụng dữ dội"
+   },
+   {
+    "id": "F7",
+    "text": "Cao huyết áp nhẹ đang uống thuốc"
+   },
+   {
+    "id": "F8",
+    "text": "Chưa từng phẫu thuật"
+   }
+  ]
+ },
+ {
+  "case_id": "C42",
+  "meddies_id": "e0bd5fec-d444-48d4-9e9a-f6da03168d2c",
+  "disease": "Táo bón",
+  "age": 21,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Em đi vệ sinh khó khăn hơn bình thường ạ.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị gần 1 tuần"
+   },
+   {
+    "id": "F2",
+    "text": "Phân cứng và khô, phải rặn nhiều, cảm giác chưa đi hết"
+   },
+   {
+    "id": "F3",
+    "text": "Bụng hơi nặng khó chịu sau ăn"
+   },
+   {
+    "id": "F4",
+    "text": "Không đau bụng, không chảy máu"
+   },
+   {
+    "id": "F5",
+    "text": "Uống khoảng 1,5 lít nước mỗi ngày"
+   },
+   {
+    "id": "F6",
+    "text": "Dạo này ăn qua loa, ít rau, hay ăn bánh mì xúc xích"
+   },
+   {
+    "id": "F7",
+    "text": "Làm thu ngân, ít tập thể dục"
+   },
+   {
+    "id": "F8",
+    "text": "Chưa uống thuốc gì"
+   }
+  ]
+ },
+ {
+  "case_id": "C43",
+  "meddies_id": "b7d08844-48e2-4d8e-b18a-c0cf96560b7e",
+  "disease": "Viêm dạ dày ruột",
+  "age": 6,
+  "sex": null,
+  "speaker": "phụ huynh",
+  "opening": "Bé nhà tôi mấy hôm nay bị đau bụng và nôn ói, không chịu ăn gì cả.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị từ hôm qua"
+   },
+   {
+    "id": "F2",
+    "text": "Đau bụng quanh rốn, từng cơn"
+   },
+   {
+    "id": "F3",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F4",
+    "text": "Đi ngoài phân hơi lỏng, không có máu"
+   },
+   {
+    "id": "F5",
+    "text": "Uống nước vào là nôn ra hết"
+   },
+   {
+    "id": "F6",
+    "text": "Người uể oải, không chịu chơi"
+   },
+   {
+    "id": "F7",
+    "text": "Nước tiểu vàng sẫm và ít hơn bình thường"
+   }
+  ]
+ },
+ {
+  "case_id": "C44",
+  "meddies_id": "df0cdf82-38c3-44fb-831f-10117ccacb79",
+  "disease": "Viêm dạ dày ruột",
+  "age": 37,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Em bị đau bụng dữ dội, nôn mửa và tiêu chảy liên tục.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bắt đầu từ tối qua, gần 24 giờ"
+   },
+   {
+    "id": "F2",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F3",
+    "text": "Không đi ngoài ra máu"
+   },
+   {
+    "id": "F4",
+    "text": "Đã uống oresol nhưng vẫn nôn và đi ngoài liên tục"
+   },
+   {
+    "id": "F5",
+    "text": "Gần đây hay bị đau dạ dày"
+   }
+  ]
+ },
+ {
+  "case_id": "C45",
+  "meddies_id": "96e1a95d-7fe5-45cf-a00f-a0930e9a4322",
+  "disease": "Xuất huyết tiêu hóa",
+  "age": 44,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị đau bụng âm ỉ, có lúc cồn cào như đói.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Có hôm đi vệ sinh thấy phân màu đen, dính và rất hôi"
+   },
+   {
+    "id": "F2",
+    "text": "Có lần đi vệ sinh xong đứng dậy bị loạng choạng"
+   },
+   {
+    "id": "F3",
+    "text": "Đau ngay dưới xương ức, nóng rát"
+   },
+   {
+    "id": "F4",
+    "text": "Bị khoảng 3-4 ngày, hay vào ban đêm và sáng sớm"
+   },
+   {
+    "id": "F5",
+    "text": "Có tiền sử đau dạ dày nhưng không điều trị"
+   },
+   {
+    "id": "F6",
+    "text": "Gần đây hay uống thuốc giảm đau đầu, không nhớ tên"
+   },
+   {
+    "id": "F7",
+    "text": "Cồn cào nhưng không ăn uống được"
+   }
+  ]
+ },
+ {
+  "case_id": "C46",
+  "meddies_id": "d92b99b2-e1af-4cac-82e5-62a86142a9de",
+  "disease": "Xuất huyết tiêu hóa",
+  "age": null,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Tôi bị đau bụng dữ dội ở vùng thượng vị.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Nôn ra máu"
+   },
+   {
+    "id": "F2",
+    "text": "Đi ngoài phân đen"
+   },
+   {
+    "id": "F3",
+    "text": "Bắt đầu từ hôm qua, hôm nay đau nặng hơn nhiều"
+   },
+   {
+    "id": "F4",
+    "text": "Mệt, chóng mặt khi đứng lên"
+   },
+   {
+    "id": "F5",
+    "text": "Có tiền sử viêm loét dạ dày"
+   },
+   {
+    "id": "F6",
+    "text": "Đang dùng Amoxicillin do bác sĩ kê từ 2 tuần trước"
+   },
+   {
+    "id": "F7",
+    "text": "Đã uống thuốc đau dạ dày không đỡ"
+   }
+  ]
+ },
+ {
+  "case_id": "C47",
+  "meddies_id": "c9bba1da-4287-4f2e-a11c-1777c16e6571",
+  "disease": "Lỵ amip",
+  "age": 11,
+  "sex": null,
+  "speaker": "bản thân",
+  "opening": "Em bị đau bụng và đi ngoài nhiều lần trong ngày ạ.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Phân lỏng có nhiều máu và nhầy"
+   },
+   {
+    "id": "F2",
+    "text": "Đi ngoài khoảng 5-7 lần mỗi ngày"
+   },
+   {
+    "id": "F3",
+    "text": "Đau âm ỉ quanh rốn, thỉnh thoảng có cơn dữ dội, 5-6/10"
+   },
+   {
+    "id": "F4",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F5",
+    "text": "Buồn nôn nhưng không nôn"
+   },
+   {
+    "id": "F6",
+    "text": "Mệt mỏi, chán ăn"
+   },
+   {
+    "id": "F7",
+    "text": "Đi tiểu ít, uống nước ít"
+   },
+   {
+    "id": "F8",
+    "text": "Hôm qua ăn bánh mì thịt ở hàng quán gần nhà"
+   }
+  ]
+ },
+ {
+  "case_id": "C48",
+  "meddies_id": "21f76a52-7520-4d0e-a9c8-099cb36bc97d",
+  "disease": "Lỵ amip",
+  "age": 40,
+  "sex": "nữ",
+  "speaker": "bản thân",
+  "opening": "Dạo này tôi hay bị đau bụng, đi ngoài nhiều lần trong ngày.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Phân lỏng có nhầy máu, có khi chỉ ra nước nhầy và máu"
+   },
+   {
+    "id": "F2",
+    "text": "Bị gần 2 tuần, mỗi ngày đi 4-5 lần"
+   },
+   {
+    "id": "F3",
+    "text": "Đau âm ỉ quanh rốn và dưới rốn, có lúc quặn"
+   },
+   {
+    "id": "F4",
+    "text": "Máu đỏ tươi, lượng ít nhưng tăng dần"
+   },
+   {
+    "id": "F5",
+    "text": "Không sốt"
+   },
+   {
+    "id": "F6",
+    "text": "Sút từ 52kg xuống 49kg trong 2 tuần"
+   },
+   {
+    "id": "F7",
+    "text": "Mệt mỏi, chán ăn"
+   },
+   {
+    "id": "F8",
+    "text": "Mẹ từng bị polyp đại tràng"
+   },
+   {
+    "id": "F9",
+    "text": "Trước đây từng bị viêm loét dạ dày nhẹ"
+   },
+   {
+    "id": "F10",
+    "text": "Là giáo viên mầm non"
+   }
+  ]
+ },
+ {
+  "case_id": "C49",
+  "meddies_id": "eda8b0be-44f3-4543-b72c-c81d136ba7a8",
+  "disease": "Xơ gan",
+  "age": 33,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Gần đây tôi hay mệt mỏi, chán ăn, bụng có vẻ to ra.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bụng to dần gần 2 tháng, không đau nhưng nặng và đầy hơi"
+   },
+   {
+    "id": "F2",
+    "text": "Chân hơi sưng nhẹ, nhất là cuối ngày"
+   },
+   {
+    "id": "F3",
+    "text": "Quần áo rộng ra, mệt rã rời"
+   },
+   {
+    "id": "F4",
+    "text": "Khám sức khỏe từng được nói men gan hơi cao"
+   },
+   {
+    "id": "F5",
+    "text": "Không có tiền sử bệnh gan hay tim"
+   },
+   {
+    "id": "F6",
+    "text": "Da và mắt không vàng"
+   },
+   {
+    "id": "F7",
+    "text": "Nước tiểu vàng nhạt bình thường"
+   },
+   {
+    "id": "F8",
+    "text": "Hơi khó thở khi đi nhanh hoặc leo cầu thang"
+   }
+  ]
+ },
+ {
+  "case_id": "C50",
+  "meddies_id": "9fe21122-c6fb-4434-b6a5-a1d6fb3ed6df",
+  "disease": "Xơ gan",
+  "age": 75,
+  "sex": "nam",
+  "speaker": "bản thân",
+  "opening": "Dạo này bụng tôi cứ trương lên, nặng nề, đi lại khó chịu lắm.",
+  "facts": [
+   {
+    "id": "F1",
+    "text": "Bị hơn một tháng"
+   },
+   {
+    "id": "F2",
+    "text": "Mệt mỏi"
+   },
+   {
+    "id": "F3",
+    "text": "Ngứa ngáy khắp người"
+   },
+   {
+    "id": "F4",
+    "text": "Cảm giác chướng đầy bụng trên, ăn không ngon"
+   },
+   {
+    "id": "F5",
+    "text": "Có vẻ gầy đi"
+   },
+   {
+    "id": "F6",
+    "text": "Hay chuột rút ở chân ban đêm"
+   },
+   {
+    "id": "F7",
+    "text": "Uống một ly rượu nhỏ mỗi bữa tối đã nhiều năm"
+   },
+   {
+    "id": "F8",
+    "text": "Da và mắt không vàng"
+   },
+   {
+    "id": "F9",
+    "text": "Nước tiểu, phân không thấy thay đổi"
+   },
+   {
+    "id": "F10",
+    "text": "Không có bệnh nền, không dùng thuốc"
+   }
+  ]
+ }
+]
